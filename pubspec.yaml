@@ -1,9 +1,9 @@
 name: smart_datetime
 description: "A lightweight Dart package for formatting DateTime objects into readable strings. Designed to simplify date and time formatting in Dart & Flutter projects."
 version: 0.0.1
-homepage: https://github.com/S6AVI/datetime_formatters
-repository: https://github.com/S6AVI/datetime_formatters
-issue_tracker: https://github.com/S6AVI/datetime_formatters/issues
+homepage: https://github.com/S6AVI/smart_datetime
+repository: https://github.com/S6AVI/smart_datetime
+issue_tracker: https://github.com/S6AVI/smart_datetime/issues
 
 
 environment:
